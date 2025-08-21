@@ -58,6 +58,8 @@ p {
     box-shadow: none;
     place-items: center;
     background-color: #63666e;
+    transition:
+        background-color 0.3s;
 }
 
 .cell:hover {
@@ -100,6 +102,8 @@ p {
     color: black;
     background: white;
     border-radius: 8px;
+    transition:
+        background-color 0.1s;
 }
 
 #reset:hover {
